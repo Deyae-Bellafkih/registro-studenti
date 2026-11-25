@@ -29,7 +29,7 @@ const studenti = [
   }
 ]
 
-webserverapp.get('/studenti', (req, res) => {
+webserverapp.get('/', (req, res) => {
   const classe = req.query.classe;
   const risultato = [];
   for (let i = 0; i < studenti.length; i++) {
